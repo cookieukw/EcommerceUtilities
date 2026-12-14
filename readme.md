@@ -38,11 +38,29 @@ Changes the visual hierarchy of product prices by prioritizing the standard pric
 
 Conditional discounts remain visible, but they no longer dominate the product's price display.
 
+**Before · extension off**
+
+![Before: the coupon price is emphasized, while the regular price is easy to miss](Shopee/real-price-before.svg)
+
+**After · extension on**
+
+![After: the regular price is prominent and the coupon price is secondary](Shopee/real-price-after.svg)
+
+The lower price may depend on a coupon that is not available to every shopper. The extension makes the no-coupon price the main price and gives conditional offers less emphasis.
+
 #### Localized Dates
 
 Converts review timestamps into readable, localized dates based on the browser's language preferences.
 
 The utility removes unnecessary timestamps and automatically hides the year when it matches the current year, making reviews easier to read and compare.
+
+**Before · extension off**
+
+![Before: the review date is shown as a numeric timestamp](Shopee/localized-dates-before.svg)
+
+**After · extension on**
+
+![After: the date is localized and the current year is hidden](Shopee/localized-dates-after.svg)
 
 ## Installation
 

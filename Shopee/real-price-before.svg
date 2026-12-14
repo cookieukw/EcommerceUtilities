@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Shopee price before using the extension</title>
+  <desc id="desc">The coupon-only price is emphasized, while the regular price is smaller and less visible. An annotation identifies the regular price.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11" fill="none" stroke="#f1c75b" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="430" rx="18" fill="#202020"/>
+  <text x="30" y="42" fill="#f0eeee" font-family="Arial,sans-serif" font-size="23" font-weight="700">BEFORE · Extension off</text>
+  <text x="30" y="83" fill="#d7d7d7" font-family="Arial,sans-serif" font-size="21">Crochet Animal Drink Cozy</text>
+  <text x="30" y="116" fill="#bdbdbd" font-family="Arial,sans-serif" font-size="17">4.9 ★★★★★   ·   10 reviews   ·   99 sold</text>
+  <rect x="30" y="143" width="940" height="48" fill="#b93312"/>
+  <text x="52" y="174" fill="#fff4ed" font-family="Arial,sans-serif" font-size="20" font-weight="700">FLASH DEAL</text>
+  <rect x="30" y="191" width="940" height="205" fill="#2b2422"/>
+  <text x="58" y="263" fill="#ff5a45" font-family="Arial,sans-serif" font-size="47" font-weight="700">R$18.12</text>
+  <text x="260" y="258" fill="#ff684f" font-family="Arial,sans-serif" font-size="18">with coupon ›</text>
+  <text x="58" y="298" fill="#aaa" font-family="Arial,sans-serif" font-size="20">or R$18.31</text>
+  <text x="58" y="335" fill="#92908f" font-family="Arial,sans-serif" font-size="15">Import duties and taxes may apply.</text>
+  <rect x="540" y="216" width="402" height="68" rx="10" fill="#383126" stroke="#f1c75b" stroke-width="2"/>
+  <text x="560" y="244" fill="#f6d879" font-family="Arial,sans-serif" font-size="17" font-weight="700">REGULAR PRICE</text>
+  <text x="560" y="269" fill="#e8e0cc" font-family="Arial,sans-serif" font-size="16">R$18.31 is the price without a coupon.</text>
+  <path d="M540 262C480 285 400 300 205 294" fill="none" stroke="#f1c75b" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="540" y="326" fill="#d5d0c5" font-family="Arial,sans-serif" font-size="16">The lower price may require a coupon</text>
+  <text x="540" y="350" fill="#d5d0c5" font-family="Arial,sans-serif" font-size="16">that is not available to every shopper.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Shopee price with Real Price Highlighter enabled</title>
+  <desc id="desc">The regular price is shown prominently. The coupon-only price is still visible, but subdued and clearly labeled as conditional.</desc>
+  <defs>
+    <marker id="price-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11" fill="none" stroke="#8fb49b" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="430" rx="18" fill="#202020"/>
+  <text x="30" y="42" fill="#f0eeee" font-family="Arial,sans-serif" font-size="23" font-weight="700">AFTER · Extension on</text>
+  <text x="30" y="83" fill="#d7d7d7" font-family="Arial,sans-serif" font-size="21">Crochet Animal Drink Cozy</text>
+  <text x="30" y="116" fill="#bdbdbd" font-family="Arial,sans-serif" font-size="17">4.9 ★★★★★   ·   10 reviews   ·   99 sold</text>
+  <rect x="30" y="143" width="940" height="48" fill="#b93312"/>
+  <text x="52" y="174" fill="#fff4ed" font-family="Arial,sans-serif" font-size="20" font-weight="700">FLASH DEAL</text>
+  <rect x="30" y="191" width="940" height="205" fill="#2b2422"/>
+  <text x="58" y="273" fill="#f4f0eb" font-family="Arial,sans-serif" font-size="53" font-weight="700">R$18.31</text>
+  <text x="60" y="310" fill="#aaa6a2" font-family="Arial,sans-serif" font-size="17">Regular price · no coupon needed</text>
+  <text x="60" y="355" fill="#aaa6a2" font-family="Arial,sans-serif" font-size="17">R$18.12 with coupon, when available</text>
+  <text x="60" y="378" fill="#817d79" font-family="Arial,sans-serif" font-size="14">Coupon offers may not be available to everyone.</text>
+  <rect x="605" y="222" width="337" height="72" rx="10" fill="#28342d" stroke="#8fb49b" stroke-width="2"/>
+  <text x="626" y="251" fill="#b5d5bd" font-family="Arial,sans-serif" font-size="17" font-weight="700">PRICE YOU CAN EXPECT</text>
+  <text x="626" y="277" fill="#e5eee7" font-family="Arial,sans-serif" font-size="16">Shown first, without conditions.</text>
+  <path d="M605 258C520 228 425 238 276 269" fill="none" stroke="#8fb49b" stroke-width="3" marker-end="url(#price-arrow)"/>
+  <text x="605" y="337" fill="#aaa6a2" font-family="Arial,sans-serif" font-size="16">Conditional discount stays visible,</text>
+  <text x="605" y="361" fill="#aaa6a2" font-family="Arial,sans-serif" font-size="16">but no longer dominates the price.</text>
+</svg>
