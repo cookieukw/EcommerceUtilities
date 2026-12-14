@@ -34,9 +34,7 @@ Each marketplace has its own directory containing independent utilities.
 
 #### Real Price Highlighter
 
-Changes the visual hierarchy of product prices by prioritizing the standard price over promotional prices restricted to specific payment methods.
-
-Conditional discounts remain visible, but they no longer dominate the product's price display.
+Makes the standard, no-coupon price the primary price shown on the product page. Coupon-only prices remain visible but are deemphasized and labeled as conditional, since a coupon may not be available to every shopper.
 
 **Before · extension off**
 
@@ -46,7 +44,7 @@ Conditional discounts remain visible, but they no longer dominate the product's 
 
 ![After: the regular price is prominent and the coupon price is secondary](Shopee/real-price-after.svg)
 
-The lower price may depend on a coupon that is not available to every shopper. The extension makes the no-coupon price the main price and gives conditional offers less emphasis.
+The utility changes only how prices are presented on the page. It does not apply coupons or change the amount charged.
 
 #### Localized Dates
 
