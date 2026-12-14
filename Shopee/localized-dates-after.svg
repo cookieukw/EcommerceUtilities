@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
   <title id="title">Review date with Localized Dates enabled</title>
-  <desc id="desc">The same review shows a readable English date with the current year omitted.</desc>
+  <desc id="desc">The same review shows a readable English date and localized review time with the current year omitted.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M1 1L9 5L1 9" fill="none" stroke="#8fb49b" stroke-width="2"/>
@@ -12,7 +12,7 @@
   <path d="M46 68c2-13 10-19 18-19s16 6 18 19" fill="none" stroke="#aaa" stroke-width="3"/>
   <text x="120" y="48" fill="#d5dbe0" font-family="Arial,sans-serif" font-size="23">lucasbasques661</text>
   <text x="120" y="91" fill="#ee6449" font-family="Arial,sans-serif" font-size="31" letter-spacing="2">★★★★★</text>
-  <text x="120" y="132" fill="#9aa5ae" font-family="Arial,sans-serif" font-size="19">December 14 | Variation: Lizard</text>
+  <text x="120" y="132" fill="#9aa5ae" font-family="Arial,sans-serif" font-size="19">December 14 at 6:27 AM | Variation: Lizard</text>
   <rect x="600" y="102" width="245" height="36" rx="8" fill="#28342d" stroke="#8fb49b" stroke-width="2"/>
   <text x="617" y="126" fill="#b5d5bd" font-family="Arial,sans-serif" font-size="16" font-weight="700">LOCALIZED DATE</text>
   <path d="M600 122C555 130 520 132 455 130" fill="none" stroke="#8fb49b" stroke-width="3" marker-end="url(#arrow)"/>

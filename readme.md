@@ -50,9 +50,9 @@ The lower price may depend on a coupon that is not available to every shopper. T
 
 #### Localized Dates
 
-Converts review timestamps into readable, localized dates based on the browser's language preferences.
+Converts review timestamps into readable, localized dates and times based on the browser's language preferences.
 
-The utility removes unnecessary timestamps and automatically hides the year when it matches the current year, making reviews easier to read and compare.
+The utility keeps the review time, formats it for the browser's locale, and hides the year when it matches the current year, making reviews easier to read and compare.
 
 **Before · extension off**
 
@@ -60,7 +60,7 @@ The utility removes unnecessary timestamps and automatically hides the year when
 
 **After · extension on**
 
-![After: the date is localized and the current year is hidden](Shopee/localized-dates-after.svg)
+![After: the date and time are localized, and the current year is hidden](Shopee/localized-dates-after.svg)
 
 ## Installation
 

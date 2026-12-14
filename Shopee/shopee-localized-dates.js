@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Shopee - Localized Dates
 // @namespace    shopee-localized-dates
-// @version      2.0.0
-// @description  Automatically localizes Shopee review dates based on browser language.
+// @version      2.1.0
+// @description  Automatically localizes Shopee review dates and times based on browser language.
 // @include      /^https:\/\/(?:[a-z0-9-]+\.)*shopee\.(?:com(?:\.[a-z]{2})?|co\.[a-z]{2}|[a-z]{2})\/.*/
 // @run-at       document-idle
 // @grant        none
@@ -33,31 +33,53 @@
     ].join(', ');
 
     const DATE_REGEX =
-    /^(\d{4})[-/](\d{2})[-/](\d{2})(?:[T\s]+\d{2}:\d{2}(?::\d{2})?)?(?=\s*(?:\||$))/;
+    /^(\d{4})[-/](\d{2})[-/](\d{2})(?:[T\s]+(\d{2}):(\d{2})(?::\d{2})?)?(?=\s*(?:\||$))/;
 
-    const formatterWithYear = new Intl.DateTimeFormat(locale, {
-        day: 'numeric',
-        month: CONFIG.monthFormat,
-        year: 'numeric'
-    });
+    function createFormatter(includeYear, includeTime) {
+        const options = {
+            day: 'numeric',
+            month: CONFIG.monthFormat
+        };
 
-    const formatterWithoutYear = new Intl.DateTimeFormat(locale, {
-        day: 'numeric',
-        month: CONFIG.monthFormat
-    });
+        if (includeYear) {
+            options.year = 'numeric';
+        }
 
-    function formatDate(year, month, day) {
+        if (includeTime) {
+            options.hour = 'numeric';
+            options.minute = '2-digit';
+        }
+
+        return new Intl.DateTimeFormat(locale, options);
+    }
+
+    const formatters = {
+        dateWithYear: createFormatter(true, false),
+        dateWithoutYear: createFormatter(false, false),
+        dateTimeWithYear: createFormatter(true, true),
+        dateTimeWithoutYear: createFormatter(false, true)
+    };
+
+    function formatDate(year, month, day, hour, minute) {
+        const hasTime = hour !== undefined && minute !== undefined;
+        const hours = hasTime ? Number(hour) : 12;
+        const minutes = hasTime ? Number(minute) : 0;
+
         const date = new Date(
             Number(year),
-                              Number(month) - 1,
-                              Number(day),
-                              12, 0, 0
+            Number(month) - 1,
+            Number(day),
+            hours,
+            minutes,
+            0
         );
 
         if (
             date.getFullYear() !== Number(year) ||
             date.getMonth() !== Number(month) - 1 ||
-            date.getDate() !== Number(day)
+            date.getDate() !== Number(day) ||
+            date.getHours() !== hours ||
+            date.getMinutes() !== minutes
         ) {
             return null;
         }
@@ -68,11 +90,11 @@
         CONFIG.hideCurrentYear &&
         Number(year) === currentYear;
 
-        const formatter = hideYear
-        ? formatterWithoutYear
-        : formatterWithYear;
+        const formatterKey = hasTime
+        ? hideYear ? 'dateTimeWithoutYear' : 'dateTimeWithYear'
+        : hideYear ? 'dateWithoutYear' : 'dateWithYear';
 
-        return formatter.format(date);
+        return formatters[formatterKey].format(date);
     }
 
     function processElement(element) {
@@ -82,9 +104,9 @@
 
         if (!match) return;
 
-        const [, year, month, day] = match;
+        const [, year, month, day, hour, minute] = match;
 
-        const formatted = formatDate(year, month, day);
+        const formatted = formatDate(year, month, day, hour, minute);
 
         if (!formatted) return;
 
